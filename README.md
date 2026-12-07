@@ -27,24 +27,24 @@ O script mostra os arquivos que contém o termo de busca e também mostra o núm
 ## Instalação
 
 **Debian (Sid):**   
-  sudo apt install zenity jq unzip poppler-utils odt2txt xlsx2csv catdoc \
-       unrar libcdr-tools ripgrep ripgrep-all pandoc ffmpeg
+  `sudo apt install zenity jq unzip poppler-utils odt2txt xlsx2csv catdoc unrar libcdr-tools ripgrep ripgrep-all pandoc ffmpeg`   
 
   Obs.: o "unrar" fica no componente non-free do Debian; habilite-o no
-  sources.list se a instalação falhar.
+  sources.list se a instalação falhar.   
 
 **Linux Mint / Ubuntu:**   
-  sudo apt install zenity jq unzip poppler-utils odt2txt xlsx2csv catdoc \
-       unrar libcdr-tools ripgrep pandoc ffmpeg
+  `sudo apt install zenity jq unzip poppler-utils odt2txt xlsx2csv catdoc unrar libcdr-tools ripgrep pandoc ffmpeg`    
+       
   O pacote "ripgrep-all" não existe no apt do Mint/Ubuntu: baixe o binário
   em https://github.com/phiresky/ripgrep-all/releases e copie "rga" e
   "rga-preproc" para /usr/local/bin.
 
 **Fedora:**   
-  sudo dnf install zenity jq unzip poppler-utils odt2txt catdoc \
-       libcdr-tools ripgrep pandoc ffmpeg-free
-  - xlsx2csv: pipx install xlsx2csv
-  - unrar: repositório RPM Fusion (non-free)
+  `sudo dnf install zenity jq unzip poppler-utils odt2txt catdoc libcdr-tools ripgrep pandoc ffmpeg-free`   
+       
+  - xlsx2csv: pipx install xlsx2csv   
+  - unrar: repositório RPM Fusion (non-free)   
   - rga: binário do GitHub (mesmo link acima) ou "cargo install ripgrep_all"
-  (nomes de pacotes do Fedora: confira com "dnf search" se algum falhar)   
+   
+  (nomes de pacotes do Fedora: confira com "dnf search" se algum falhar)      
 
